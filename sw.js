@@ -1,4 +1,4 @@
-const CACHE_NAME = "carcassonne-sandbox-13c6cb97e599";
+const CACHE_NAME = "carcassonne-sandbox-84d078a5ddf6";
 const CACHE_PREFIX = "carcassonne-sandbox-";
 const OPTIONAL_CACHE_MESSAGE = "CACHE_OPTIONAL_ASSETS";
 const CRITICAL_CACHE_URLS = [
@@ -16,6 +16,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/manrope-latin-ext-Ch3YOpNY.woff2",
   "/assets/manrope-vietnamese-usUDDRr7.woff2",
   "/images/carcassonne-lab-preview-v2.jpg",
+  "/images/carcassonne-lab-preview-v3.jpg",
   "/licenses/THIRD_PARTY_NOTICES.txt",
   "/public-pages.css",
   "/tournament-icons/asian-cup.png",
