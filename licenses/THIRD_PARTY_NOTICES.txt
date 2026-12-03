@@ -1,8 +1,32 @@
-THIRD-PARTY FONT AND ICON NOTICES
-=================================
+THIRD-PARTY ASSET CREDITS AND LICENSE NOTICES
+=============================================
 
-This application bundles DM Sans, Manrope, and Material Symbols.
-Their license notices and full license texts follow.
+Abstractssonne tile artwork
+---------------------------
+Design by Melvin Quaresma and Héctor Madrona, with refinements by Iwan Bel.
+Lab uses the tile artwork with optional muted and grayscale display filters.
+Lab's Alchemy, Steampunk, Illuminated Manuscript, Stained Glass, Christmas,
+Delft Blue, Layered Papercut, and Alpine Woodcut tile styles adapt Abstractssonne's
+feature layouts and use AI-generated illustrations and textures.
+Project announcement:
+https://ludopedia.com.br/topico/79438/carcassonne-uma-versao-minimalista-abstrata
+
+Board backgrounds
+-----------------
+Textures from Subtle Patterns by Toptal. Contributors include Tomislava Babić,
+Listvetra, Ringococo, Jordan Pittman, Richard Tabor, Atle Mo, Janos Koos,
+Max Rudberg, and Lopez Théo.
+https://www.toptal.com/designers/subtlepatterns/
+
+The Subtle Patterns archive lists Creative Commons Attribution-ShareAlike
+3.0 Unported. Toptal describes current submissions as Creative Commons.
+https://github.com/atlemo/SubtlePatterns/blob/gh-pages/README.md
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.toptal.com/designers/subtlepatterns/submit/
+
+Fonts and interface icons
+-------------------------
+DM Sans, Manrope, and Material Symbols license notices follow.
 
 ----------------------------------------------------------------
 DM SANS — SIL OPEN FONT LICENSE 1.1
@@ -27,7 +51,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -124,7 +148,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
