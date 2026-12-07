@@ -1,9 +1,9 @@
-const CACHE_NAME = "carcassonne-sandbox-84d078a5ddf6";
+const CACHE_NAME = "carcassonne-sandbox-eefc330267a6";
 const CACHE_PREFIX = "carcassonne-sandbox-";
 const OPTIONAL_CACHE_MESSAGE = "CACHE_OPTIONAL_ASSETS";
 const CRITICAL_CACHE_URLS = [
   "/",
-  "/assets/app-BGrohXOu.js",
+  "/assets/app-BNaVNTpu.js",
   "/assets/app-DiGjgDlj.css",
   "/assets/material-symbols-outlined-CeOSsXN5.woff2"
 ];
@@ -94,7 +94,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-D7WpkZHa.js",
+  "/assets/SearchPanel-kammrY_k.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -530,7 +530,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/tile_71-Gt9G7xne.webp",
   "/assets/tile_72-De8y3QTl.webp",
   "/assets/tileable_wood_texture-DMAuHUfI.png",
-  "/assets/tournament-navigation-FJ4O7Cb8.json",
+  "/assets/tournament-navigation-knCW1HE2.json",
   "/assets/type_01-BMB2lznz.webp",
   "/assets/type_01-BtTWzvFL.webp",
   "/assets/type_01-ClkvPpQJ.webp",
@@ -874,7 +874,7 @@ const OPTIONAL_CACHE_URLS = [
 ];
 const OPTIONAL_CACHE_CONCURRENCY = 2;
 const REUSABLE_CACHE_URLS = [
-  "/assets/app-BGrohXOu.js",
+  "/assets/app-BNaVNTpu.js",
   "/assets/app-DiGjgDlj.css",
   "/assets/black-B7brNto3.webp",
   "/assets/black-BU4DyrZD.webp",
@@ -948,7 +948,7 @@ const REUSABLE_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-D7WpkZHa.js",
+  "/assets/SearchPanel-kammrY_k.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -1384,7 +1384,7 @@ const REUSABLE_CACHE_URLS = [
   "/assets/tile_71-Gt9G7xne.webp",
   "/assets/tile_72-De8y3QTl.webp",
   "/assets/tileable_wood_texture-DMAuHUfI.png",
-  "/assets/tournament-navigation-FJ4O7Cb8.json",
+  "/assets/tournament-navigation-knCW1HE2.json",
   "/assets/type_01-BMB2lznz.webp",
   "/assets/type_01-BtTWzvFL.webp",
   "/assets/type_01-ClkvPpQJ.webp",
