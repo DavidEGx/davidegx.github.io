@@ -1,10 +1,10 @@
-const CACHE_NAME = "carcassonne-sandbox-eefc330267a6";
+const CACHE_NAME = "carcassonne-sandbox-f725955e4899";
 const CACHE_PREFIX = "carcassonne-sandbox-";
 const OPTIONAL_CACHE_MESSAGE = "CACHE_OPTIONAL_ASSETS";
 const CRITICAL_CACHE_URLS = [
   "/",
-  "/assets/app-BNaVNTpu.js",
-  "/assets/app-DiGjgDlj.css",
+  "/assets/app-Bt1lam9W.js",
+  "/assets/app-DVmnBW1f.css",
   "/assets/material-symbols-outlined-CeOSsXN5.woff2"
 ];
 const OPTIONAL_CACHE_URLS = [
@@ -30,6 +30,7 @@ const OPTIONAL_CACHE_URLS = [
   "/tournament-icons/world-championship.webp",
   "/tournament-icons/wtcoc.png",
   "/404.html",
+  "/assets/AiAssistant-CDAvzEcT.js",
   "/assets/black-B7brNto3.webp",
   "/assets/black-BU4DyrZD.webp",
   "/assets/black-C-9kXh0N.webp",
@@ -94,7 +95,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-kammrY_k.js",
+  "/assets/SearchPanel-K8ZMWPz1.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -870,12 +871,29 @@ const OPTIONAL_CACHE_URLS = [
   "/icons/favicon-32.png",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
-  "/icons/icon-maskable-512.png"
+  "/icons/icon-maskable-512.png",
+  "/ai/SOURCES.txt",
+  "/ai/a71d2ab-ort1.31.1/GPL-3.0.txt",
+  "/ai/a71d2ab-ort1.31.1/ORT-LICENSE.txt",
+  "/ai/a71d2ab-ort1.31.1/ThirdPartyNotices.txt",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne.mjs",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne_core.mjs",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne_core.wasm",
+  "/ai/a71d2ab-ort1.31.1/lite.json",
+  "/ai/a71d2ab-ort1.31.1/lite.onnx",
+  "/ai/a71d2ab-ort1.31.1/ort-wasm-simd-threaded.wasm",
+  "/ai/a71d2ab-ort1.31.1/ort.wasm.bundle.min.mjs",
+  "/ai/worker.mjs",
+  "/ai/a71d2ab-ort1.31.1/webgpu/model.json",
+  "/ai/a71d2ab-ort1.31.1/webgpu/model.onnx",
+  "/ai/a71d2ab-ort1.31.1/webgpu/ort-wasm-simd-threaded.asyncify.wasm",
+  "/ai/a71d2ab-ort1.31.1/webgpu/ort.webgpu.bundle.min.mjs"
 ];
 const OPTIONAL_CACHE_CONCURRENCY = 2;
 const REUSABLE_CACHE_URLS = [
-  "/assets/app-BNaVNTpu.js",
-  "/assets/app-DiGjgDlj.css",
+  "/assets/AiAssistant-CDAvzEcT.js",
+  "/assets/app-Bt1lam9W.js",
+  "/assets/app-DVmnBW1f.css",
   "/assets/black-B7brNto3.webp",
   "/assets/black-BU4DyrZD.webp",
   "/assets/black-C-9kXh0N.webp",
@@ -948,7 +966,7 @@ const REUSABLE_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-kammrY_k.js",
+  "/assets/SearchPanel-K8ZMWPz1.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -1719,7 +1737,21 @@ const REUSABLE_CACHE_URLS = [
   "/assets/yellow-farmer-BUuYcHi7.webp",
   "/assets/yellow-farmer-HJdpMRcH.webp",
   "/assets/yellow-farmer-jMtAYRdz.webp",
-  "/assets/yellow-farmer-ZLik8KvU.webp"
+  "/assets/yellow-farmer-ZLik8KvU.webp",
+  "/ai/a71d2ab-ort1.31.1/GPL-3.0.txt",
+  "/ai/a71d2ab-ort1.31.1/ORT-LICENSE.txt",
+  "/ai/a71d2ab-ort1.31.1/ThirdPartyNotices.txt",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne.mjs",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne_core.mjs",
+  "/ai/a71d2ab-ort1.31.1/ccarcassonne_core.wasm",
+  "/ai/a71d2ab-ort1.31.1/lite.json",
+  "/ai/a71d2ab-ort1.31.1/lite.onnx",
+  "/ai/a71d2ab-ort1.31.1/ort-wasm-simd-threaded.wasm",
+  "/ai/a71d2ab-ort1.31.1/ort.wasm.bundle.min.mjs",
+  "/ai/a71d2ab-ort1.31.1/webgpu/model.json",
+  "/ai/a71d2ab-ort1.31.1/webgpu/model.onnx",
+  "/ai/a71d2ab-ort1.31.1/webgpu/ort-wasm-simd-threaded.asyncify.wasm",
+  "/ai/a71d2ab-ort1.31.1/webgpu/ort.webgpu.bundle.min.mjs"
 ];
 
 async function reusePreviousAssets(cache) {
@@ -1810,13 +1842,14 @@ function fetchAndCache(request) {
   return fetchPromise;
 }
 
-async function cacheOptionalAssets() {
+async function cacheOptionalAssets(webgpu) {
   const cache = await caches.open(CACHE_NAME);
   let nextIndex = 0;
 
   async function cacheNextAssets() {
     while (nextIndex < OPTIONAL_CACHE_URLS.length) {
       const url = OPTIONAL_CACHE_URLS[nextIndex++];
+      if (!webgpu && url.includes("/webgpu/")) continue;
       try {
         if (!(await cache.match(url))) {
           await fetchAndCache(url);
@@ -1831,9 +1864,9 @@ async function cacheOptionalAssets() {
   await Promise.all(Array.from({ length: workerCount }, cacheNextAssets));
 }
 
-function cacheOptionalAssetsOnce() {
+function cacheOptionalAssetsOnce(webgpu) {
   if (!optionalCachePromise) {
-    optionalCachePromise = cacheOptionalAssets().finally(() => {
+    optionalCachePromise = cacheOptionalAssets(webgpu).finally(() => {
       optionalCachePromise = undefined;
     });
   }
@@ -1842,7 +1875,7 @@ function cacheOptionalAssetsOnce() {
 
 self.addEventListener("message", (event) => {
   if (event.data?.type !== OPTIONAL_CACHE_MESSAGE) return;
-  event.waitUntil(cacheOptionalAssetsOnce());
+  event.waitUntil(cacheOptionalAssetsOnce(event.data.webgpu));
 });
 
 async function cacheFirst(request) {
