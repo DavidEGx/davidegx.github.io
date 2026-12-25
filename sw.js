@@ -1,9 +1,9 @@
-const CACHE_NAME = "carcassonne-sandbox-0e4eed3d1aa0";
+const CACHE_NAME = "carcassonne-sandbox-4f33e33bc095";
 const CACHE_PREFIX = "carcassonne-sandbox-";
 const OPTIONAL_CACHE_MESSAGE = "CACHE_OPTIONAL_ASSETS";
 const CRITICAL_CACHE_URLS = [
   "/",
-  "/assets/app-C7YXZL0G.js",
+  "/assets/app-CpNWXd9X.js",
   "/assets/app-DVmnBW1f.css",
   "/assets/material-symbols-outlined-CeOSsXN5.woff2"
 ];
@@ -25,12 +25,13 @@ const OPTIONAL_CACHE_URLS = [
   "/tournament-icons/cs_liga.webp",
   "/tournament-icons/devir.webp",
   "/tournament-icons/etcoc.webp",
+  "/tournament-icons/gg-challenges.png",
   "/tournament-icons/gg-rivals.webp",
   "/tournament-icons/ukrainian-nationals.webp",
   "/tournament-icons/world-championship.webp",
   "/tournament-icons/wtcoc.png",
   "/404.html",
-  "/assets/AiAssistant-BVkO7GTi.js",
+  "/assets/AiAssistant-Dz286Yl0.js",
   "/assets/black-B7brNto3.webp",
   "/assets/black-BU4DyrZD.webp",
   "/assets/black-C-9kXh0N.webp",
@@ -95,7 +96,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-BXijvZdP.js",
+  "/assets/SearchPanel-DswaSa7H.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -531,7 +532,7 @@ const OPTIONAL_CACHE_URLS = [
   "/assets/tile_71-Gt9G7xne.webp",
   "/assets/tile_72-De8y3QTl.webp",
   "/assets/tileable_wood_texture-DMAuHUfI.png",
-  "/assets/tournament-navigation-DELzO4LA.json",
+  "/assets/tournament-navigation-B8cuFAiv.json",
   "/assets/type_01-BMB2lznz.webp",
   "/assets/type_01-BtTWzvFL.webp",
   "/assets/type_01-ClkvPpQJ.webp",
@@ -891,8 +892,8 @@ const OPTIONAL_CACHE_URLS = [
 ];
 const OPTIONAL_CACHE_CONCURRENCY = 2;
 const REUSABLE_CACHE_URLS = [
-  "/assets/AiAssistant-BVkO7GTi.js",
-  "/assets/app-C7YXZL0G.js",
+  "/assets/AiAssistant-Dz286Yl0.js",
+  "/assets/app-CpNWXd9X.js",
   "/assets/app-DVmnBW1f.css",
   "/assets/black-B7brNto3.webp",
   "/assets/black-BU4DyrZD.webp",
@@ -966,7 +967,7 @@ const REUSABLE_CACHE_URLS = [
   "/assets/red-farmer-DL7vPCdQ.webp",
   "/assets/red-sGJ8tLpL.webp",
   "/assets/retina_wood-Dasm1nPh.png",
-  "/assets/SearchPanel-BXijvZdP.js",
+  "/assets/SearchPanel-DswaSa7H.js",
   "/assets/SearchPanel-lYpo8S17.css",
   "/assets/tex2res4-Bo-bwDiX.png",
   "/assets/tile_01-BjV1gYo0.webp",
@@ -1402,7 +1403,7 @@ const REUSABLE_CACHE_URLS = [
   "/assets/tile_71-Gt9G7xne.webp",
   "/assets/tile_72-De8y3QTl.webp",
   "/assets/tileable_wood_texture-DMAuHUfI.png",
-  "/assets/tournament-navigation-DELzO4LA.json",
+  "/assets/tournament-navigation-B8cuFAiv.json",
   "/assets/type_01-BMB2lznz.webp",
   "/assets/type_01-BtTWzvFL.webp",
   "/assets/type_01-ClkvPpQJ.webp",
